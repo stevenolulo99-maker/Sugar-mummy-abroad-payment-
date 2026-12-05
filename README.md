@@ -1,2 +1,2 @@
 # Sugar-mummy-abroad-payment-
-m Pesa payment 
+M Pesa payment 
